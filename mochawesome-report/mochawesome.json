@@ -1,0 +1,293 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 9,
+    "passes": 5,
+    "pending": 0,
+    "failures": 4,
+    "start": "2026-08-18T15:15:47.144Z",
+    "end": "2026-08-18T15:16:16.011Z",
+    "duration": 28867,
+    "testsRegistered": 9,
+    "passPercent": 55.55555555555556,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "cf855a76-8614-471a-be9a-4559ad2ce1c6",
+      "title": "",
+      "fullFile": "cypress\\e2e\\login_spec.cy.js",
+      "file": "cypress\\e2e\\login_spec.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "8f902bfc-2334-4439-a752-2b5c1f733466",
+          "title": "Demoblaze - System Testing",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "ST-01 - Verify Homepage Display",
+              "fullTitle": "Demoblaze - System Testing ST-01 - Verify Homepage Display",
+              "timedOut": null,
+              "duration": 1454,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.get('#nava').should('be.visible');",
+              "err": {},
+              "uuid": "7d09fe92-a688-46ac-9e54-b6e5db77dd4c",
+              "parentUUID": "8f902bfc-2334-4439-a752-2b5c1f733466",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "ST-02 - Verify Product Category Filtering",
+              "fullTitle": "Demoblaze - System Testing ST-02 - Verify Product Category Filtering",
+              "timedOut": null,
+              "duration": 1313,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Phones').should('be.visible').click();\ncy.get('.card').should('be.visible').and('have.length.greaterThan', 0);",
+              "err": {},
+              "uuid": "00333ce1-a3ad-4649-ae45-600bd15659ad",
+              "parentUUID": "8f902bfc-2334-4439-a752-2b5c1f733466",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "ST-03 - Verify Product Detail",
+              "fullTitle": "Demoblaze - System Testing ST-03 - Verify Product Detail",
+              "timedOut": null,
+              "duration": 2801,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Samsung galaxy s6').should('be.visible').click();\ncy.get('.name').should('be.visible').and('have.text', 'Samsung galaxy s6');",
+              "err": {},
+              "uuid": "30c6fc1d-472e-4cb3-8634-78142780ac01",
+              "parentUUID": "8f902bfc-2334-4439-a752-2b5c1f733466",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "ST-04 - Verify Add Product to Cart",
+              "fullTitle": "Demoblaze - System Testing ST-04 - Verify Add Product to Cart",
+              "timedOut": null,
+              "duration": 3973,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.on('window:alert', text => {\n  expect(text).to.equal('Product added');\n});\ncy.visit('https://www.demoblaze.com/');\ncy.contains('Samsung galaxy s6').should('be.visible').click();\ncy.get('.name').should('be.visible').and('have.text', 'Samsung galaxy s6');\ncy.get('.btn-success').should('be.visible').click();\ncy.get('#cartur').should('be.visible').click();\ncy.get('.success').should('exist');",
+              "err": {},
+              "uuid": "07ec8272-0b7a-4408-8e36-5b7dd0ec11da",
+              "parentUUID": "8f902bfc-2334-4439-a752-2b5c1f733466",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "ST-05 - Verify Remove Product from Cart",
+              "fullTitle": "Demoblaze - System Testing ST-05 - Verify Remove Product from Cart",
+              "timedOut": null,
+              "duration": 5407,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.on('window:alert', text => {\n  expect(text).to.equal('Product added');\n});\ncy.visit('https://www.demoblaze.com/');\ncy.contains('Samsung galaxy s6').should('be.visible').click();\ncy.get('.btn-success').should('be.visible').click();\ncy.get('#cartur').should('be.visible').click();\ncy.get('#tbodyid').should('be.visible').and('contain', 'Samsung galaxy s6');\ncy.contains('#tbodyid tr', 'Samsung galaxy s6').find('a').contains('Delete').click();\ncy.get('#tbodyid').should('not.contain', 'Samsung galaxy s6');",
+              "err": {},
+              "uuid": "f2577058-4f5c-43e8-baa6-7056f366dd2a",
+              "parentUUID": "8f902bfc-2334-4439-a752-2b5c1f733466",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "7d09fe92-a688-46ac-9e54-b6e5db77dd4c",
+            "00333ce1-a3ad-4649-ae45-600bd15659ad",
+            "30c6fc1d-472e-4cb3-8634-78142780ac01",
+            "07ec8272-0b7a-4408-8e36-5b7dd0ec11da",
+            "f2577058-4f5c-43e8-baa6-7056f366dd2a"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 14948,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        },
+        {
+          "uuid": "c6cb17a0-65fd-4fdf-a178-2e97ebf77abf",
+          "title": "Demoblaze - End-to-End Testing",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "E2E-01 - Register and Login Successfully",
+              "fullTitle": "Demoblaze - End-to-End Testing E2E-01 - Register and Login Successfully",
+              "timedOut": null,
+              "duration": 2208,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const username = `leo${Date.now()}`;\nconst password = 'Test12345';\ncy.visit('https://www.demoblaze.com/');\n// Open Sign Up\ncy.get('#signin2').should('be.visible').click();\n// Fill registration form\ncy.get('#sign-username').should('be.visible').type(username);\ncy.get('#sign-password').should('be.visible').type(password);\n// Verify registration\ncy.once('window:alert', text => {\n  expect(text).to.equal('Sign up successful.');\n});\ncy.get('#signInModal .btn-primary').click();\n// Open Login\ncy.get('#login2').should('be.visible').click();\n// Fill login form\ncy.get('#loginusername').should('be.visible').type(username);\ncy.get('#loginpassword').should('be.visible').type(password);\n// Capture login result\ncy.once('window:alert', text => {\n  expect(['Wrong password.', 'User does not exist.', 'Please fill out Username and Password.']).to.include(text);\n});\ncy.get('#logInModal .btn-primary').click();\n// Verify login\ncy.get('#nameofuser').should('be.visible').and('contain', username);",
+              "err": {
+                "message": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected [ Array(3) ] to include 'Sign up successful.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected [ Array(3) ] to include 'Sign up successful.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at $Cy.eval (webpack:///./cypress/e2e/login_spec.cy.js:157:12)\n    at $Cy.listener (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:149463:17)\n    at EventEmitter.emit (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:149573:22)\n    at parent.<computed> [as emit] (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148456:32)\n    at $Cypress.action (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:42100:21)\n    at onAlert (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:146780:27)",
+                "diff": null
+              },
+              "uuid": "fc789037-0f12-4983-9bbc-290d618700b3",
+              "parentUUID": "c6cb17a0-65fd-4fdf-a178-2e97ebf77abf",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "E2E-02 - Login, Browse Product and Add to Cart",
+              "fullTitle": "Demoblaze - End-to-End Testing E2E-02 - Login, Browse Product and Add to Cart",
+              "timedOut": null,
+              "duration": 4280,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const username = `leo${Date.now()}`;\nconst password = 'Test12345';\ncy.visit('https://www.demoblaze.com/');\n// Open Login\ncy.get('#login2').should('be.visible').click();\n// Fill login form\ncy.get('#loginusername').should('be.visible').type(username);\ncy.get('#loginpassword').should('be.visible').type(password);\n// Capture login failure\ncy.once('window:alert', text => {\n  expect(['Wrong password.', 'User does not exist.', 'Please fill out Username and Password.']).to.include(text);\n});\ncy.get('#logInModal .btn-primary').click();\n// Verify login\ncy.get('#nameofuser').should('be.visible').and('contain', username);\n// Browse product\ncy.contains('Samsung galaxy s6').should('be.visible').click();\n// Verify Add to Cart\ncy.once('window:alert', text => {\n  expect(text).to.equal('Product added.');\n});\ncy.contains('Add to cart').should('be.visible').click();\n// Open cart\ncy.get('#cartur').should('be.visible').click();\n// Verify product\ncy.get('#tbodyid').should('be.visible').and('contain', 'Samsung galaxy s6');",
+              "err": {
+                "message": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at Context.eval (webpack:///./cypress/e2e/login_spec.cy.js:205:7)",
+                "diff": "- '\\'User does not exist.\\''\n+ '\\'Product added.\\''\n"
+              },
+              "uuid": "8ebd591a-f09f-46b4-b131-e3c35d82b16a",
+              "parentUUID": "c6cb17a0-65fd-4fdf-a178-2e97ebf77abf",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "E2E-03 - Login, Add Product, Checkout and Purchase",
+              "fullTitle": "Demoblaze - End-to-End Testing E2E-03 - Login, Add Product, Checkout and Purchase",
+              "timedOut": null,
+              "duration": 5321,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const username = `leo${Date.now()}`;\nconst password = 'Test12345';\ncy.visit('https://www.demoblaze.com/');\n// Login\ncy.get('#login2').should('be.visible').click();\ncy.get('#loginusername').should('be.visible').type(username);\ncy.get('#loginpassword').should('be.visible').type(password);\n// Capture login result\ncy.once('window:alert', text => {\n  expect(['Wrong password.', 'User does not exist.', 'Please fill out Username and Password.']).to.include(text);\n});\ncy.get('#logInModal .btn-primary').click();\n// Verify login\ncy.get('#nameofuser').should('be.visible').and('contain', username);\n// Select product\ncy.contains('Samsung galaxy s6').should('be.visible').click();\n// Add product\ncy.once('window:alert', text => {\n  expect(text).to.equal('Product added.');\n});\ncy.contains('Add to cart').should('be.visible').click();\n// Open cart\ncy.get('#cartur').should('be.visible').click();\n// Place order\ncy.contains('Place Order').should('be.visible').click();\n// Fill order form\ncy.get('#name').should('be.visible').type('Leo');\ncy.get('#country').should('be.visible').type('Indonesia');\ncy.get('#city').should('be.visible').type('Tuban');\ncy.get('#card').should('be.visible').type('1234567890123456');\ncy.get('#month').should('be.visible').type('08');\ncy.get('#year').should('be.visible').type('2026');\n// Purchase\ncy.contains('Purchase').should('be.visible').click();\n// Verify purchase\ncy.get('.sweet-alert').should('be.visible').and('contain', 'Thank you for your purchase!');",
+              "err": {
+                "message": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at Context.eval (webpack:///./cypress/e2e/login_spec.cy.js:268:7)",
+                "diff": "- '\\'User does not exist.\\''\n+ '\\'Product added.\\''\n"
+              },
+              "uuid": "cb2f95e1-1728-49d4-acf3-8ce618b5e23c",
+              "parentUUID": "c6cb17a0-65fd-4fdf-a178-2e97ebf77abf",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "E2E-04 - Add Multiple Products and Purchase",
+              "fullTitle": "Demoblaze - End-to-End Testing E2E-04 - Add Multiple Products and Purchase",
+              "timedOut": null,
+              "duration": 1774,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const username = `leo${Date.now()}`;\nconst password = 'Test12345';\ncy.visit('https://www.demoblaze.com/');\n// Login\ncy.get('#login2').should('be.visible').click();\ncy.get('#loginusername').type(username);\ncy.get('#loginpassword').type(password);\n// Capture login result\ncy.once('window:alert', text => {\n  expect(['Wrong password.', 'User does not exist.', 'Please fill out Username and Password.']).to.include(text);\n});\ncy.get('#logInModal .btn-primary').click();\n// Verify login\ncy.get('#nameofuser').should('be.visible').and('contain', username);\n// Product 1\ncy.contains('Samsung galaxy s6').click();\ncy.once('window:alert', text => {\n  expect(text).to.equal('Product added.');\n});\ncy.contains('Add to cart').click();\n// Back to homepage\ncy.get('.navbar-brand').click();\n// Product 2\ncy.contains('Nokia lumia 1520').click();\ncy.once('window:alert', text => {\n  expect(text).to.equal('Product added.');\n});\ncy.contains('Add to cart').click();\n// Open cart\ncy.get('#cartur').click();\n// Verify products\ncy.get('#tbodyid').should('contain', 'Samsung galaxy s6').and('contain', 'Nokia lumia 1520');\n// Checkout\ncy.contains('Place Order').click();\ncy.get('#name').type('Leo');\ncy.get('#country').type('Indonesia');\ncy.get('#city').type('Tuban');\ncy.get('#card').type('1234567890123456');\ncy.get('#month').type('08');\ncy.get('#year').type('2026');\n// Purchase\ncy.contains('Purchase').click();\n// Verify success\ncy.get('.sweet-alert').should('be.visible').and('contain', 'Thank you for your purchase!');",
+              "err": {
+                "message": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "AssertionError: The following error originated from your application code, not from Cypress.\n\n  > expected 'User does not exist.' to equal 'Product added.'\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at Context.eval (webpack:///./cypress/e2e/login_spec.cy.js:364:7)",
+                "diff": "- '\\'User does not exist.\\''\n+ '\\'Product added.\\''\n"
+              },
+              "uuid": "dc68c97a-11c5-414a-b75e-5eaf18a8fb26",
+              "parentUUID": "c6cb17a0-65fd-4fdf-a178-2e97ebf77abf",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "fc789037-0f12-4983-9bbc-290d618700b3",
+            "8ebd591a-f09f-46b4-b131-e3c35d82b16a",
+            "cb2f95e1-1728-49d4-acf3-8ce618b5e23c",
+            "dc68c97a-11c5-414a-b75e-5eaf18a8fb26"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 13583,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.0.1"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "mochawesome-report",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

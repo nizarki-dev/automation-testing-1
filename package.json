@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "test": "cypress run",
+    "report:merge": "mochawesome-merge \"mochawesome-report/*.json\" -o mochawesome-report/merged.json",
+    "report:generate": "marge mochawesome-report/merged.json -f report -o mochawesome-report",
+    "test:report": "npm run test && npm run report:merge && npm run report:generate"
+  },
+  "devDependencies": {
+    "cypress": "^15.20.1",
+    "mochawesome": "^8.0.1",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2"
+  }
+}
